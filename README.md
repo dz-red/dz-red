@@ -28,6 +28,12 @@ Java, Python, C, Rust, Go, веб, мобилки, геймдев, график�
 
 ## Что уже сделано
 
+**Системное:**
+
+| Проект | О чём |
+|---|---|
+| [Olira OS](https://github.com/dz-red/Olira) | 32-битное ядро x86 с нуля на C и ассемблере: multiboot-загрузка, VGA-драйвер с аппаратным курсором и скроллом, PS/2-клавиатура, POST-самотесты, свой шелл |
+
 **Плагины Minecraft** — Java, Paper/Spigot, всё в проде на живом сервере:
 
 | Проект | О чём |
@@ -53,9 +59,10 @@ Java, Python, C, Rust, Go, веб, мобилки, геймдев, график�
 
 ## Стек
 
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat-square&logo=gnubash&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
