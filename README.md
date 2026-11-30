@@ -5,6 +5,8 @@
 Языки программирования, компиляторы, операционные системы и системные утилиты.
 </p>
 
+<img width="1819" height="1024" alt="dz-red-logo-bg1" src="https://github.com/user-attachments/assets/d118c07d-7ac7-4425-90f2-bf1aaf09e281" />
+
 <p align="center">
 <a href="https://t.me/dzred"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://www.youtube.com/@dzred_team"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
