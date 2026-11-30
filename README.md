@@ -1,8 +1,8 @@
- <h2 align="center">DZ-RED</h2>
+<h2 align="center">DZ-RED</h2>
 
 <p align="center">
-Независимый разработчик.<br>
-Языки программирования, компиляторы, операционные системы и системные утилиты.
+Independent software developer.<br>
+Programming languages, compilers, operating systems, and system utilities.
 </p>
 
 <img width="1819" height="1024" alt="dz-red-logo-bg1" src="https://github.com/user-attachments/assets/d118c07d-7ac7-4425-90f2-bf1aaf09e281" />
@@ -14,39 +14,38 @@
 
 ---
 
-## Обо мне
+## About me
 
-Занимаюсь самостоятельной разработкой программного обеспечения.
-Основные интересы — устройство языков программирования, архитектура компиляторов, управление памятью и низкоуровневое программирование.
+I am an independent software developer primarily interested in programming language design, compiler architecture, memory management, and low-level programming.
 
-Работаю преимущественно в Linux. Разрабатываю собственные инструменты и экспериментирую с системным программным обеспечением.
+I work primarily in Linux, develop my own tools, and experiment with system software.
 
-## Основные проекты
+## Main projects
 
 ### [Wind](https://github.com/dz-red/Wind-Lang)
 
-Экспериментальный статически типизированный язык программирования с компилятором на C.
+An experimental, statically typed programming language with a compiler written in C.
 
-- Трансляция исходного кода в C и нативная сборка через GCC.
-- WGC — собственный сборщик мусора.
-- WindBind — взаимодействие с внешними C-библиотеками.
-- Hosted и Freestanding.
-- Низкоуровневые типы и указатели.
-- Обучающая диагностика компилятора.
-- Расширение для Visual Studio Code.
-- Документация на русском и английском языках.
+- Source-to-C compilation and native builds through GCC.
+- WGC — a custom garbage collector.
+- WindBind — interoperability with external C libraries.
+- Hosted and Freestanding compilation targets.
+- Low-level data types and pointers.
+- Educational compiler diagnostics.
+- Visual Studio Code extension.
+- English and Russian documentation.
 
-Компилятор и рантайм распространяются под GPL-3.0-only, собственные файлы `.wnd` — под MIT.
+The compiler and runtime are licensed under GPL-3.0-only, while project-owned `.wnd` files are licensed under MIT.
 
-[Репозиторий](https://github.com/dz-red/Wind-Lang) · [Документация](https://github.com/dz-red/Wind-Lang/blob/main/LANGUAGE.md) · [Discussions](https://github.com/dz-red/Wind-Lang/discussions)
+[Repository](https://github.com/dz-red/Wind-Lang) · [Documentation](https://github.com/dz-red/Wind-Lang/blob/main/LANGUAGE.md) · [Discussions](https://github.com/dz-red/Wind-Lang/discussions)
 
 ### [Olira OS](https://github.com/dz-red/Olira)
 
-Экспериментальное 32-битное ядро операционной системы для архитектуры x86, написанное на C и ассемблере.
+An experimental 32-bit operating system kernel for the x86 architecture, written in C and Assembly.
 
-Multiboot-загрузка, VGA-драйвер, аппаратный курсор, PS/2-клавиатура, POST-самотесты и собственная командная оболочка.
+Features include Multiboot support, a VGA driver, a hardware cursor, PS/2 keyboard support, POST self-tests, and a custom command-line shell.
 
-## Технологии
+## Technologies
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat-square)
@@ -56,13 +55,13 @@ Multiboot-загрузка, VGA-драйвер, аппаратный курсо�
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GCC](https://img.shields.io/badge/GCC-333333?style=flat-square&logo=gnu&logoColor=white)
 
-## Направления разработки
+## Areas of interest
 
-- Проектирование языков программирования.
-- Компиляторы и среды выполнения.
-- Управление памятью.
-- Низкоуровневое программирование.
-- Системные утилиты для Linux.
+- Programming language design.
+- Compilers and runtime systems.
+- Memory management.
+- Low-level programming.
+- Linux system utilities.
 
 ---
 
