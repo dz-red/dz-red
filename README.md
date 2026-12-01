@@ -1,5 +1,7 @@
 <div align="center">
-<img width="1819" height="1024" alt="dz-red-logo-nobg2" src="https://github.com/user-attachments/assets/c658cc6b-8da6-4603-bb99-b1e2f37f3eda" />
+  
+  <img width="1819" height="1024" alt="dz-red-logo-nobg2" src="https://github.com/user-attachments/assets/1253ccc4-a4b3-41fd-b71e-baa54bab8183" />
+
 
   <p>Independent software developer · Compilers · Systems software</p>
 
