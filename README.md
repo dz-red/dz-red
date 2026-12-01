@@ -1,7 +1,6 @@
 <div align="center">
-  <img width="760" src="https://github.com/user-attachments/assets/d118c07d-7ac7-4425-90f2-bf1aaf09e281" alt="DZ-RED" />
+<img width="1819" height="1024" alt="dz-red-logo-nobg2" src="https://github.com/user-attachments/assets/c658cc6b-8da6-4603-bb99-b1e2f37f3eda" />
 
-  <h1>DZ-RED</h1>
   <p>Independent software developer · Compilers · Systems software</p>
 
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=F5121B&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=46&amp;lines=source+%E2%86%92+AST+%E2%86%92+C+%E2%86%92+native;Programming+language+design;Runtime+systems+%26+memory+management;Low-level+development+on+Linux" alt="Programming languages, compilers and low-level development" />
