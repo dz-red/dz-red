@@ -2,9 +2,7 @@
   
   <img width="3245" height="593" alt="dz-red_shapka2" src="https://github.com/user-attachments/assets/9f9ad39d-b988-4cb7-a4b6-fa9ab5032fbd" />
 
-
-
-  <h1>Independent software developer · Compilers · Systems software</h1>
+  <p>Independent software developer · Compilers · Systems software</p>
 
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=F5121B&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=46&amp;lines=source+%E2%86%92+AST+%E2%86%92+C+%E2%86%92+native;Programming+language+design;Runtime+systems+%26+memory+management;Low-level+development+on+Linux" alt="Programming languages, compilers and low-level development" />
 
