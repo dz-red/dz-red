@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>DZ-RED Profile</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f5f6f7;font:20px/1.35 "Segoe UI",sans-serif;background:#0d1117}
+.art{width:1000px;position:relative;overflow:hidden;border:1px solid #333c44;border-radius:22px}
+.hero{height:326px;display:grid;grid-template-columns:204px 1fr;align-items:center;padding:35px 52px;background:linear-gradient(112deg,#27171c 4%,#16191e 52%,#102d2c)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:6px;background:linear-gradient(90deg,#f5121b 0 32%,#09d9bd 75%)}
+.brand{width:174px;height:174px;object-fit:contain;background:#160e12;border:1px solid #6f2c36;border-radius:32px;padding:13px}
+.eyebrow{font:600 16px Consolas,monospace;letter-spacing:2px;color:#76e9d8}
+h1{font-size:84px;line-height:1;margin:7px 0 14px;letter-spacing:-4px}
+h1 em{color:#ff484e;font-style:normal}
+p,h2{margin:0}
+.hero p{font-size:24px;color:#d5dde2}
+.hero .note{font-size:19px;color:#aab8bf;margin-top:8px}
+.motif{position:absolute;right:47px;top:45px;display:grid;grid-template-columns:repeat(3,25px);gap:7px;transform:rotate(-12deg);opacity:.7}
+.motif i{width:25px;height:25px;background:#15605b}.motif i:nth-child(3n){background:#12cbb3}.motif i:nth-child(5n){background:#df373e}
+.card{height:146px;background:#151c23;display:grid;grid-template-columns:105px 1fr;align-items:center;gap:22px;padding:19px 36px;border-left:5px solid var(--accent)}
+.card h2{font-size:38px;line-height:1.13}
+.card p{color:#cad3db;font-size:21px;margin-top:7px}
+.mark{width:84px;height:84px;border-radius:17px;background:#0c141a;color:var(--accent);border:1px solid #394550;display:grid;place-items:center;font:700 29px Consolas,monospace}
+.mark img{width:58px;height:58px;object-fit:contain}
+.wind{--accent:#4dedcf;background:linear-gradient(115deg,#102f2d,#131c23 75%)}.olira{--accent:#82d8ea}
+</style>
+<section class="art hero" id="hero">
+<img class="brand" src="../dz-red-logo-nobg1.png" alt="">
+<div><div class="eyebrow">ПРИВЕТ, Я</div><h1>DZ<em>‑</em>RED</h1><p>Делаю Wind, свой язык программирования.</p><p class="note">Люблю разбираться, что происходит между кодом и железом.</p></div>
+<div class="motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<section class="art card wind" id="wind"><div class="mark"><img src="../wind_1024x1024.png" alt=""></div><div><h2>Wind 4.0</h2><p>Мой язык со статической типизацией и генерацией C.</p></div></section>
+<section class="art card olira" id="olira"><div class="mark">x86</div><div><h2>Olira OS</h2><p>32-битное ядро x86, которое я пишу с нуля.</p></div></section>
+</html>
