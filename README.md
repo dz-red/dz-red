@@ -28,18 +28,18 @@ $ cat developer.conf
 ## 02 / Wind
 
 <div align="center">
-  <a href="https://github.com/dz-red/Wind-Lang"><img src="https://img.shields.io/badge/WIND-V3-F5121B?style=for-the-badge&labelColor=161616" alt="Wind V3" /></a>
+  <a href="https://github.com/dz-red/Wind-Lang"><img src="https://img.shields.io/badge/WIND-4.0.0-F5121B?style=for-the-badge&labelColor=161616" alt="Wind 4.0.0" /></a>
   <br />
   <b>Minimal syntax. Rich semantics.</b>
   <p>A statically typed, compiled language for applications and low-level development.</p>
-  <a href="https://github.com/dz-red/Wind-Lang/releases"><img src="https://img.shields.io/github/v/release/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525" alt="Release" /></a>
+  <a href="https://github.com/dz-red/Wind-Lang/releases/tag/v4.0.0"><img src="https://img.shields.io/github/v/release/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525" alt="Release" /></a>
   <a href="https://github.com/dz-red/Wind-Lang/stargazers"><img src="https://img.shields.io/github/stars/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525" alt="Stars" /></a>
   <a href="https://github.com/dz-red/Wind-Lang/commits/"><img src="https://img.shields.io/github/last-commit/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525" alt="Last commit" /></a>
 </div>
 
 <table>
 <tr><th width="50%">HOSTED</th><th width="50%">FREESTANDING</th></tr>
-<tr><td>Managed memory<br />Runtime services<br />Exceptions and collections<br />Native library interoperability</td><td>Explicit memory management<br />Native ELF objects<br />C ABI interoperability<br />No mandatory GC or libc</td></tr>
+<tr><td>Managed memory<br />Native threads, channels and atomics<br />Runtime services<br />Exceptions and collections<br />Native library interoperability</td><td>Explicit memory management<br />Native ELF objects<br />C ABI interoperability<br />No mandatory GC or libc</td></tr>
 </table>
 
 ### Compiler architecture
@@ -68,12 +68,12 @@ flowchart TD
 | WindBind | External C library interoperability |
 | Object model | Classes, structures, inheritance, interfaces and virtual dispatch |
 | Runtime | Managed values, collections, exceptions and runtime services |
-| Tooling | CLI, diagnostics, VS Code extension and bilingual documentation |
+| Tooling | CLI, diagnostics, wndpkg, VS Code extension and bilingual documentation |
 
 <details>
 <summary><b>Runtime and memory management</b></summary>
 
-WGC uses explicit roots rather than conservative C stack scanning. Boehm GC remains available. Post-V3 development includes deterministic cleanup with `defer`, memory diagnostics and cross-platform WGC qualification. Native Windows qualification has passed; Linux and macOS qualification is ongoing. These development changes are distinct from the published V3 release.
+WGC uses explicit roots. Boehm GC remains available. Hosted supports native OS threads, scoped joins, channels, atomics and unique ownership transfer with both collectors. Full native Hosted threading qualification on Intel macOS remains open.
 
 Freestanding uses explicit allocation and release contracts. Its x86-64 ELF execution path has been tested on Linux; standalone bare-metal validation remains separate work.
 
@@ -82,14 +82,14 @@ Freestanding uses explicit allocation and release contracts. Its x86-64 ELF exec
 <details>
 <summary><b>Platforms and licensing</b></summary>
 
-Wind V3 is distributed for Linux, Windows and macOS. The compiler and runtime are GPL-3.0-only with an output and runtime exception, subject to its conditions. Project-owned `.wnd` files are MIT-licensed. Third-party components retain their own licenses.
+Wind 4.0.0 is distributed for Linux, Windows and macOS. Signed Linux package repositories are available at [Wind Packages](https://dz-red.github.io/Wind-Lang/). Native package preparation on Windows and macOS remains experimental. The compiler and runtime are GPL-3.0-only with an output and runtime exception, subject to its conditions. Project-owned `.wnd` files are MIT-licensed. Third-party components retain their own licenses.
 
 </details>
 
 <div align="center">
 <a href="https://github.com/dz-red/Wind-Lang"><img src="https://img.shields.io/badge/Source-161616?style=for-the-badge&logo=github&logoColor=F5121B" alt="Source" /></a>
 <a href="https://dz-red.github.io/Wind-Lang/"><img src="https://img.shields.io/badge/Website-161616?style=for-the-badge&logo=readthedocs&logoColor=F5121B" alt="Website" /></a>
-<a href="https://github.com/dz-red/Wind-Lang/releases"><img src="https://img.shields.io/badge/Releases-161616?style=for-the-badge&logo=github&logoColor=F5121B" alt="Releases" /></a>
+<a href="https://github.com/dz-red/Wind-Lang/releases/tag/v4.0.0"><img src="https://img.shields.io/badge/Releases-161616?style=for-the-badge&logo=github&logoColor=F5121B" alt="Releases" /></a>
 <a href="https://github.com/dz-red/Wind-Lang/blob/main/LANGUAGE.md"><img src="https://img.shields.io/badge/Docs-161616?style=for-the-badge&logo=readthedocs&logoColor=F5121B" alt="Documentation" /></a>
 </div>
 
